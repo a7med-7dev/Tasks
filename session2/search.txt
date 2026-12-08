@@ -1,0 +1,11 @@
+1. do-while loop
+
+A do-while loop repeats a block of code while a condition is true 
+The code /// runs at least one time ///
+
+
+
+2.Arrays
+
+An Arrays is used to /// store multiple values in one variable ///
+Each element has an index starting from zero
