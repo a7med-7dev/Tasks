@@ -1,0 +1,11 @@
+Strings=> 
+
+A string is a sequence of characters used to store text.
+In JavaScript, strings can be written using single or double quotes.
+=====================================================================
+
+Functions=>
+
+A function is a block of code designed to perform a specific task.
+Functions help us reuse code and make programs easier to understand
+=====================================================================
